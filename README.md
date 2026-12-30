@@ -4,6 +4,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2)](https://www.linkedin.com/in/saurabh-singh-aa3b5a27b)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116)](https://leetcode.com/u/saurabhsingh2413878/)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?logo=geeksforgeeks&logoColor=white)](https://share.google/7MVF2H9VmbSrAKSMM)
 
 </div>
 
