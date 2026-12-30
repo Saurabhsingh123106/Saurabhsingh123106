@@ -7,6 +7,15 @@
 
 </div>
 
+## 🌌 My 3D Portfolio
+<div align="center">
+
+<a href="https://github.com/Saurabhsingh123106/Saurabhsingh123106/blob/main/assets/portfolio.mp4"><img src="https://cdn.jsdelivr.net/gh/Saurabhsingh123106/Saurabhsingh123106@main/assets/portfolio.webp" alt="Walkthrough of my 3D portfolio" width="800"></a>
+
+Built with React, TypeScript and Three.js · <a href="https://github.com/Saurabhsingh123106/Saurabhsingh123106/blob/main/assets/portfolio.mp4">Watch the video</a>
+
+</div>
+
 ## 🚀 Projects
 <table>
 <tr>
