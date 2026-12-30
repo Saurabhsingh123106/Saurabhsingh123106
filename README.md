@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Saurabh Singh 👋
 
-<!--
-**Saurabhsingh123106/Saurabhsingh123106** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build web applications with Python and FastAPI that work on everyday problems.
 
-Here are some ideas to get you started:
+## 🚀 Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[CivicSense AI](https://github.com/Saurabhsingh123106/CivicSense-AI)**: citizens report civic issues with a photo; a YOLOv8 model detects the issue type, and admins track reports on a live map.
+- **[WorknPlay](https://github.com/Saurabhsingh123106/WorknPlay)**: a marketplace connecting labour workers, employers, players and sports-event organizers.
+
+## 🛠️ Tech Stack
+
+- **Languages:** Python, JavaScript, HTML, CSS
+- **Backend:** FastAPI, SQLAlchemy, JWT authentication
+- **Database:** PostgreSQL
+- **AI / Maps:** YOLOv8, Leaflet.js
