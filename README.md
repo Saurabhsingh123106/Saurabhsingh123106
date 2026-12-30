@@ -39,3 +39,10 @@ YOLOv8, SQLAlchemy, Tesseract.js
 
 ## 📊 3D Contributions
 ![3D contribution graph](./profile-3d-contrib/profile-night-rainbow.svg)
+
+## 🧩 LeetCode
+<div align="center">
+
+[![LeetCode stats](https://leetcard.jacoblin.cool/saurabhsingh2413878?theme=dark&font=Fira%20Code&ext=heatmap)](https://leetcode.com/u/saurabhsingh2413878/)
+
+</div>
