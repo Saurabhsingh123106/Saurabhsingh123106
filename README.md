@@ -1,4 +1,10 @@
-# Hi, I'm Saurabh Singh 👋
+<div align="center">
+
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Saurabh%20Singh&fontSize=60&animation=fadeIn)
+
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=B.Tech+CSE+%40+PSIT+Kanpur;Software+Development+%7C+Backend+%7C+Applied+ML;Open+to+opportunities)
+
+</div>
 
 B.Tech CSE student at **PSIT Kanpur**, interested in software development, backend and applied ML. Open to learning and opportunities.
 
@@ -23,7 +29,10 @@ B.Tech CSE student at **PSIT Kanpur**, interested in software development, backe
 - AWS Training & Certification: *Introduction to Generative AI: Art of the Possible*
 
 ## 🛠️ Tech Stack
-- **Languages:** Python, Java, JavaScript, TypeScript, HTML, CSS
-- **Backend:** FastAPI, Flask, SQLAlchemy, PostgreSQL
-- **ML:** TensorFlow, YOLOv8
-- **Frontend:** React, Three.js
+<div align="center">
+
+![Tech](https://skillicons.dev/icons?i=py,java,js,ts,html,css,fastapi,flask,postgres,tensorflow,react,threejs,tailwind,git,github&perline=8)
+
+</div>
+
+YOLOv8, SQLAlchemy, Tesseract.js
