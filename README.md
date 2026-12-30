@@ -1,6 +1,6 @@
 <div align="center">
 
-![Terminal introducing Saurabh Singh](./assets/terminal.svg)
+![Terminal introducing Saurabh Singh](https://cdn.jsdelivr.net/gh/Saurabhsingh123106/Saurabhsingh123106@main/assets/terminal.svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2)](https://www.linkedin.com/in/saurabh-singh-aa3b5a27b)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116)](https://leetcode.com/u/saurabhsingh2413878/)
@@ -12,13 +12,13 @@
 <tr>
 <td width="50%" valign="top">
 <h3>🎓 PlacementSaathi</h3>
-<img src="./assets/placement.png" alt="PlacementSaathi screenshot">
+<img src="https://cdn.jsdelivr.net/gh/Saurabhsingh123106/Saurabhsingh123106@main/assets/placement.png" alt="PlacementSaathi screenshot">
 <p>Placement eligibility checker for students, built with AI assistance.</p>
 <a href="https://saurabhsingh123106.github.io/placement-saathi/"><b>Live demo</b></a> · <a href="https://github.com/Saurabhsingh123106/placement-saathi">Code</a>
 </td>
 <td width="50%" valign="top">
 <h3>🥭 The Mango World</h3>
-<img src="./assets/mango.png" alt="The Mango World screenshot">
+<img src="https://cdn.jsdelivr.net/gh/Saurabhsingh123106/Saurabhsingh123106@main/assets/mango.png" alt="The Mango World screenshot">
 <p>A portal for mango farmers: photo analysis, weather advice, schemes and more. Team project.</p>
 <a href="https://github.com/Saurabhsingh123106/The-Mango-World">Code</a>
 </td>
@@ -62,7 +62,7 @@
 YOLOv8, SQLAlchemy, Tesseract.js
 
 ## 📊 3D Contributions
-![3D contribution graph](./profile-3d-contrib/profile-night-rainbow.svg)
+![3D contribution graph](https://cdn.jsdelivr.net/gh/Saurabhsingh123106/Saurabhsingh123106@main/profile-3d-contrib/profile-night-rainbow.svg)
 
 ## 🧩 LeetCode
 <div align="center">
@@ -72,4 +72,4 @@ YOLOv8, SQLAlchemy, Tesseract.js
 </div>
 
 ## 🐍 Contribution Snake
-![Snake eating the contribution graph](./assets/snake.svg)
+![Snake eating the contribution graph](https://cdn.jsdelivr.net/gh/Saurabhsingh123106/Saurabhsingh123106@main/assets/snake.svg)
