@@ -1,32 +1,56 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Saurabh%20Singh&fontSize=60&animation=fadeIn)
+![Terminal introducing Saurabh Singh](./assets/terminal.svg)
 
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=B.Tech+CSE+%40+PSIT+Kanpur;Software+Development+%7C+Backend+%7C+Applied+ML;Open+to+opportunities)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2)](https://www.linkedin.com/in/saurabh-singh-aa3b5a27b)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116)](https://leetcode.com/u/saurabhsingh2413878/)
 
 </div>
 
-B.Tech CSE student at **PSIT Kanpur**, interested in software development, backend and applied ML. Open to learning and opportunities.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2)](https://www.linkedin.com/in/saurabh-singh-aa3b5a27b)
-
-## 💼 Experience
-- Selected for an internship at **Infotact Solutions** as Associate L1, Java Development
-
 ## 🚀 Projects
-| Project | About |
-|---|---|
-| [CivicSense AI](https://github.com/Saurabhsingh123106/CivicSense-AI) | AI-based civic issue reporting with GPS, duplicate clustering and an admin dashboard (team project) |
-| [The Mango World](https://github.com/Saurabhsingh123106/The-Mango-World) | A portal for mango farmers: photo analysis, weather advice, schemes and more (team project) |
-| Mango Leaf Disease Classification | TensorFlow and EfficientNetB0 transfer learning, 98%+ validation accuracy (team project) |
-| [PlacementSaathi](https://saurabhsingh123106.github.io/placement-saathi/) | Placement eligibility checker for students, built with AI assistance |
-| [WorknPlay](https://github.com/Saurabhsingh123106/WorknPlay) | Marketplace for labour workers, employers, players and sports-event organizers |
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🎓 PlacementSaathi</h3>
+<img src="./assets/placement.png" alt="PlacementSaathi screenshot">
+<p>Placement eligibility checker for students, built with AI assistance.</p>
+<a href="https://saurabhsingh123106.github.io/placement-saathi/"><b>Live demo</b></a> · <a href="https://github.com/Saurabhsingh123106/placement-saathi">Code</a>
+</td>
+<td width="50%" valign="top">
+<h3>🥭 The Mango World</h3>
+<img src="./assets/mango.png" alt="The Mango World screenshot">
+<p>A portal for mango farmers: photo analysis, weather advice, schemes and more. Team project.</p>
+<a href="https://github.com/Saurabhsingh123106/The-Mango-World">Code</a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3>🏙️ CivicSense AI</h3>
+<p>Civic issue reporting with YOLOv8 detection, GPS, duplicate clustering and an admin map. Team project.</p>
+<a href="https://github.com/Saurabhsingh123106/CivicSense-AI">Code</a>
+</td>
+<td valign="top">
+<h3>🛠️ WorknPlay</h3>
+<p>Marketplace connecting labour workers, employers, players and sports-event organizers.</p>
+<a href="https://github.com/Saurabhsingh123106/WorknPlay">Code</a>
+</td>
+</tr>
+</table>
 
-## 🏆 Achievements
-- CivicSense AI selected in the internal first round of **Smart India Hackathon 2026** (Team Deepnova)
-- Presented The Mango World at the **TechExpo-2026 Grand Finale**
-- Presented Medilens at **PROTECH 2025**, PSIT Kanpur
-- AWS Training & Certification: *Introduction to Generative AI: Art of the Possible*
+**Also:** Mango Leaf Disease Classification with TensorFlow and EfficientNetB0, 98%+ validation accuracy (team project).
+
+## 🗺️ My Journey
+| When | Milestone |
+|---|---|
+| 2025 | 🔬 Presented **Medilens** at PROTECH 2025, PSIT Kanpur |
+| Nov 2025 | 🥭 Started building **The Mango World** with a team |
+| Jun 2026 | 🌿 Built the mango leaf disease model |
+| Aug 2026 | 🏆 **CivicSense AI** selected in the SIH 2026 internal first round |
+| Sep 2026 | ☕ Selected for a Java Development internship at **Infotact Solutions** |
+| Nov 2026 | 🎤 Presented at the **TechExpo-2026 Grand Finale** |
+| Dec 2026 | 🎓 Launched **PlacementSaathi** |
+
+**Certification:** AWS Training & Certification, Introduction to Generative AI: Art of the Possible
 
 ## 🛠️ Tech Stack
 <div align="center">
@@ -46,3 +70,6 @@ YOLOv8, SQLAlchemy, Tesseract.js
 [![LeetCode stats](https://leetcard.jacoblin.cool/saurabhsingh2413878?theme=dark&font=Fira%20Code&ext=heatmap)](https://leetcode.com/u/saurabhsingh2413878/)
 
 </div>
+
+## 🐍 Contribution Snake
+![Snake eating the contribution graph](./assets/snake.svg)

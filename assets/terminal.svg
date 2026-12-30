@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330" width="820" font-family="Consolas,Menlo,DejaVu Sans Mono,monospace" font-size="17">
+<style>.l{opacity:0;animation:s .4s forwards}@keyframes s{to{opacity:1}}.k{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+<rect width="820" height="330" rx="12" fill="#0d1117" stroke="#30363d"/>
+<circle cx="24" cy="22" r="7" fill="#ff5f56"/><circle cx="46" cy="22" r="7" fill="#ffbd2e"/><circle cx="68" cy="22" r="7" fill="#27c93f"/>
+<text x="410.0" y="28" fill="#8b949e" text-anchor="middle" font-size="14">saurabh@psit: ~</text>
+<text class="l" style="animation-delay:0.0s" x="24" y="68"><tspan fill="#3fb950">$ </tspan><tspan fill="#e6edf3">whoami</tspan></text>
+<text class="l" style="animation-delay:0.7s" x="24" y="98"><tspan fill="#79c0ff">Saurabh Singh | B.Tech CSE @ PSIT Kanpur</tspan></text>
+<text class="l" style="animation-delay:1.4s" x="24" y="128"><tspan fill="#3fb950">$ </tspan><tspan fill="#e6edf3">cat focus.txt</tspan></text>
+<text class="l" style="animation-delay:2.0999999999999996s" x="24" y="158"><tspan fill="#79c0ff">Software development, backend, applied ML</tspan></text>
+<text class="l" style="animation-delay:2.8s" x="24" y="188"><tspan fill="#3fb950">$ </tspan><tspan fill="#e6edf3">ls projects/</tspan></text>
+<text class="l" style="animation-delay:3.5s" x="24" y="218"><tspan fill="#79c0ff">CivicSense-AI  Mango-World  PlacementSaathi  WorknPlay</tspan></text>
+<text class="l" style="animation-delay:4.199999999999999s" x="24" y="248"><tspan fill="#3fb950">$ </tspan><tspan fill="#e6edf3">echo $STATUS</tspan></text>
+<text class="l" style="animation-delay:4.8999999999999995s" x="24" y="278"><tspan fill="#3fb950">Open to learning and opportunities</tspan></text>
+<rect class="k" x="24" y="300" width="10" height="18" fill="#e6edf3"/></svg>
