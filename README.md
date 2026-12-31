@@ -2,6 +2,7 @@
 
 ![Terminal introducing Saurabh Singh](https://cdn.jsdelivr.net/gh/Saurabhsingh123106/Saurabhsingh123106@main/assets/terminal.svg)
 
+[![Resume](https://img.shields.io/badge/Resume-View%20PDF-D32F2F)](https://github.com/Saurabhsingh123106/Saurabhsingh123106/blob/main/assets/Saurabh_Singh_Resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2)](https://www.linkedin.com/in/saurabh-singh-aa3b5a27b)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116)](https://leetcode.com/u/saurabhsingh2413878/)
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/saurabhsinib65)
