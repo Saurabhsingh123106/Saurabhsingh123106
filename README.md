@@ -4,7 +4,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2)](https://www.linkedin.com/in/saurabh-singh-aa3b5a27b)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116)](https://leetcode.com/u/saurabhsingh2413878/)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?logo=geeksforgeeks&logoColor=white)](https://share.google/7MVF2H9VmbSrAKSMM)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/saurabhsinib65)
 
 </div>
 
@@ -78,6 +78,13 @@ YOLOv8, SQLAlchemy, Tesseract.js
 <div align="center">
 
 [![LeetCode stats](https://leetcard.jacoblin.cool/saurabhsingh2413878?theme=dark&font=Fira%20Code&ext=heatmap)](https://leetcode.com/u/saurabhsingh2413878/)
+
+</div>
+
+## 💚 GeeksforGeeks
+<div align="center">
+
+[![GeeksforGeeks stats](https://gfgstatscard.vercel.app/saurabhsinib65)](https://www.geeksforgeeks.org/profile/saurabhsinib65)
 
 </div>
 
